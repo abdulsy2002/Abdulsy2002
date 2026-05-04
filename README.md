@@ -38,7 +38,7 @@ I am a passionate **Software Developer** and **AI/ML Enthusiast** from Nigeria, 
 A responsive company website built as part of my training project.
 
 🔗 Project Link: https://abdulsy2002.github.io/abdulsy-novatech/index.html
-                https://abdulsy2002.github.io/nigerian-police-ambassadors-expols-kano-base/
+  project link 2    https://abdulsy2002.github.io/nigerian-police-ambassadors-expols-kano-base/
 
 ---
 
